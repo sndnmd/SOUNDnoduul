@@ -233,6 +233,9 @@
             display: block;
             letter-spacing: 2px;
         }
+        /* v244: links to the two guides (quickstart.html / pro.html next to the app); they open in a new tab so the running song is not lost */
+        .brand-guides { display: flex; gap: 14px; margin-top: 3px; }
+        .brand-guides a.brand-link { font-weight: 800; letter-spacing: 1.5px; padding: 5px 0; margin-top: 0; }
         a.brand-link {
             font-size: 10px;
             color: var(--text-color) !important;
@@ -2296,10 +2299,14 @@
                         <rect x="19.5" y="5" width="5.5" height="17" fill="#7692cb" stroke="#1a1a1a" stroke-width="1.5"/>
                         <rect x="26" y="11" width="5.5" height="11" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
                     </svg>
-                    <h1>SOUNDnoduul <span class="version-tag">v243</span></h1>
+                    <h1>SOUNDnoduul <span class="version-tag">v244</span></h1>
                 </div>
                 <span>PRO AUDIO WORKSTATION</span>
                 <a class="brand-link" href="https://sndnmd.github.io/SOUNDnoduul/" target="_blank" rel="noopener">sndnmd.github.io/SOUNDnoduul</a>
+                <div class="brand-guides">
+                    <a class="brand-link" href="./quickstart.html" target="_blank" rel="noopener">QUICKSTART</a>
+                    <a class="brand-link" href="./pro.html" target="_blank" rel="noopener">PRO GUIDE</a>
+                </div>
             </div>
             <div class="preset-actions">
                 <button class="btn-action" onclick="triggerImportPreset()">LOAD</button>
@@ -2312,7 +2319,7 @@
                 <input type="file" id="preset-file-input" accept="application/json,.json,image/png,image/jpeg,.png,.jpg,.jpeg" style="display:none;" onchange="handlePresetFileSelected(event)">
                 <input type="file" id="photo-carrier-input" accept="image/*" style="display:none;" onchange="handlePhotoCarrierSelected(event)">
             </div>
-            <div class="melodic-offset-hint">KEEP saves a photo-preset only to you, on this device - KEEPERS shows that local collection. SHARE also uploads it to a public gallery everyone can see - SHARED shows that shared collection.</div>
+            <div class="melodic-offset-hint">KEEP saves a photo-preset only to you, on this device - KEEPERS shows that local collection. SHARE also uploads it to a public gallery everyone can see - SHARED shows that shared collection. QUICKSTART and PRO GUIDE open the two manuals in a new tab; their example songs open here with one tap.</div>
         </div>
 
         <div id="gallery-modal" class="gallery-modal">
